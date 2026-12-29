@@ -1111,6 +1111,9 @@ css
     <option value="HKI 14">Từ vựng bài học -HKI 14</option>
     <option value="HKI 15">Từ vựng bài học -HKI 15</option>
     <option value="HKI 16">Từ vựng bài học -HKI 16</option>
+    <option value="Focus 01">Từ vựng bài học-Focus 01</option>
+    <option value="Focus 02">Từ vựng bài học-Focus 02</option>
+    <option value="Focus 03">Từ vựng bài học-Focus 03</option>
 
   </select>
 
@@ -4149,9 +4152,135 @@ const data = {
 
 ],
 
-  "HKI 16": [
+  "Focus 01": [
+  // Cấu trúc thời điểm / sắp xảy ra
+  { en: "be about to + V (phr) /bi əˈbaʊt tuː/", vn: "sắp sửa làm gì (ngay lập tức)", tick: false },
+  { en: "be due to + V (phr) /bi djuː tuː/", vn: "dự kiến, đến hẹn sẽ làm gì (theo lịch trình/kế hoạch)", tick: false },
+  { en: "be on the verge/brink/point of + V-ing (phr) /bi ɒn ðə vɜːdʒ/", vn: "đang trên bờ vực, sát mép làm gì", tick: false },
+
+  // Giáo dục, học tập & nghề nghiệp
+  { en: "assessment (n) /əˈsesmənt/", vn: "sự đánh giá, bài kiểm tra đánh giá", tick: false },
+  { en: "assignment (n) /əˈsaɪnmənt/", vn: "bài tập được giao, nhiệm vụ", tick: false },
+  { en: "campus (n) /ˈkæmpəs/", vn: "khuôn viên trường (đại học)", tick: false },
+  { en: "curriculum (n) /kəˈrɪkjələm/", vn: "chương trình học, giáo trình", tick: false },
+  { en: "degree (n) /dɪˈɡriː/", vn: "bằng cấp (đại học/sau đại học); mức độ", tick: false },
+  { en: "undergraduate (n/adj) /ˌʌndəˈɡrædʒuət/", vn: "sinh viên đại học (chưa tốt nghiệp) / thuộc bậc đại học", tick: false },
+  { en: "enrollment (n) /ɪnˈrəʊlmənt/", vn: "sự ghi danh, nhập học", tick: false },
+  { en: "exclusion (n) /ɪkˈskluːʒn/", vn: "sự đình chỉ, đuổi học; sự loại trừ", tick: false },
+  { en: "innovation (n) /ˌɪnəˈveɪʃn/", vn: "sự đổi mới, cải tiến", tick: false },
+  { en: "competition (n) /ˌkɒmpəˈtɪʃn/", vn: "sự cạnh tranh; cuộc thi", tick: false },
+  { en: "prospects (n) /ˈprɒspekts/", vn: "triển vọng (nghề nghiệp, tương lai)", tick: false },
+  { en: "determination (n) /dɪˌtɜːmɪˈneɪʃn/", vn: "sự quyết tâm, kiên định", tick: false },
+  { en: "formal (adj) /ˈfɔːml/", vn: "chính quy, trang trọng, chính thức", tick: false },
+  { en: "compulsory (adj) /kəmˈpʌlsəri/", vn: "bắt buộc", tick: false },
+  { en: "optional (adj) /ˈɒpʃənl/", vn: "tự chọn, không bắt buộc", tick: false },
+  { en: "prospective (adj) /prəˈspektɪv/", vn: "tiềm năng, tương lai, sắp tới (~ students/clients)", tick: false },
+  { en: "autonomous (adj) /ɔːˈtɒnəməs/", vn: "tự chủ, độc lập", tick: false },
+  { en: "vocational (adj) /vəʊˈkeɪʃənl/", vn: "thuộc về nghề nghiệp, hướng nghiệp (~ training)", tick: false },
+  { en: "ambiguous (adj) /æmˈbɪɡjuəs/", vn: "mơ hồ, đa nghĩa, không rõ ràng", tick: false },
+  { en: "applicable (adj) /əˈplɪkəbl/", vn: "có thể áp dụng, thích hợp (be ~ to)", tick: false },
+  { en: "studious (adj) /ˈstjuːdiəs/", vn: "chăm chỉ học hành, hiếu học", tick: false },
+  { en: "pursue (v) /pəˈsjuː/", vn: "theo đuổi (~ a degree/career)", tick: false },
+  { en: "recruit (v/n) /rɪˈkruːt/", vn: "tuyển dụng / tân binh, nhân sự mới", tick: false },
+  { en: "promote (v) /prəˈməʊt/", vn: "thăng chức; thúc đẩy, quảng bá", tick: false },
+
+  // Tâm lý, y tế & nhận thức
+  { en: "symptom (n) /ˈsɪmptəm/", vn: "triệu chứng", tick: false },
+  { en: "diagnosis (n) /ˌdaɪəɡˈnəʊsɪs/", vn: "sự chẩn đoán, kết luận bệnh", tick: false },
+  { en: "focus (n/v) /ˈfəʊkəs/", vn: "sự tập trung / tập trung (~ on)", tick: false },
+  { en: "process (n/v) /ˈprəʊses/", vn: "quá trình / xử lý (thông tin, dữ liệu)", tick: false },
+  { en: "attention span (np) /əˈtenʃn spæn/", vn: "khoảng chú ý, khả năng tập trung liên tục", tick: false },
+  { en: "hyperactive (adj) /ˌhaɪpərˈæktɪv/", vn: "tăng động, hiếu động quá mức", tick: false },
+  { en: "disability (n) /ˌdɪsəˈbɪləti/", vn: "khuyết tật, tình trạng suy giảm chức năng", tick: false },
+
+  // Phrasal verbs, collocations & giới từ
+  { en: "bond with sb (phr v) /bɒnd wɪð/", vn: "gắn kết, tạo mối quan hệ thân thiết với ai", tick: false },
+  { en: "clamp down on sth (phr v) /klæmp daʊn ɒn/", vn: "siết chặt, trấn áp (gian lận, vi phạm)", tick: false },
+  { en: "come up with sth (phr v) /kʌm ʌp wɪð/", vn: "nghĩ ra (ý tưởng, giải pháp)", tick: false },
+  { en: "cross out (phr v) /krɒs aʊt/", vn: "gạch bỏ", tick: false },
+  { en: "drop out of (phr v) /drɒp aʊt əv/", vn: "bỏ học, rút lui giữa chừng", tick: false },
+  { en: "hand in (phr v) /hænd ɪn/", vn: "nộp (bài, hồ sơ)", tick: false },
+  { en: "look over (phr v) /lʊk ˈəʊvə(r)/", vn: "xem qua, rà soát nhanh", tick: false },
+  { en: "make up for (phr v) /meɪk ʌp fɔː(r)/", vn: "bù đắp cho", tick: false },
+  { en: "make do with (phr v) /meɪk duː wɪð/", vn: "tạm dùng, xoay xở với cái có sẵn", tick: false },
+  { en: "pick up (phr v) /pɪk ʌp/", vn: "học lỏm, tiếp thu tự nhiên (ngoại ngữ, kỹ năng); đón, nhặt lên", tick: false },
+  { en: "take advantage of (phr) /teɪk ədˈvɑːntɪdʒ əv/", vn: "tận dụng, lợi dụng", tick: false },
+  { en: "in brief (phr) /ɪn briːf/", vn: "tóm lại, nói ngắn gọn", tick: false },
+  { en: "specialise in (phr v) /ˈspeʃəlaɪz ɪn/", vn: "chuyên về", tick: false },
+  { en: "relevant to (adj) /ˈreləvənt tuː/", vn: "liên quan tới, thiết thực với", tick: false },
+  { en: "suitable for (adj) /ˈsuːtəbl fɔː(r)/", vn: "phù hợp với", tick: false },
+
+  // Năng lượng, lưới điện & thời tiết cực đoan
+  { en: "coordinate (v) /kəʊˈɔːdɪneɪt/", vn: "điều phối, phối hợp", tick: false },
+  { en: "extreme weather (np) /ɪkˌstriːm ˈweðə(r)/", vn: "thời tiết cực đoan", tick: false },
+  { en: "face (v/n) /feɪs/", vn: "đối mặt, đương đầu / mặt, bề mặt", tick: false },
+  { en: "be faced with (phr) /bi feɪst wɪð/", vn: "phải đối mặt với", tick: false },
+  { en: "power outage (np) /ˈpaʊər aʊtɪdʒ/", vn: "sự mất điện, cúp điện", tick: false },
+  { en: "deal with (phr v) /diːl wɪð/", vn: "giải quyết, đối phó với", tick: false },
+  { en: "battery (n) /ˈbætri/", vn: "pin, ắc quy", tick: false },
+  { en: "lease (v/n) /liːs/", vn: "cho thuê / thuê dài hạn; hợp đồng thuê", tick: false },
+  { en: "instead of (prep) /ɪnˈsted əv/", vn: "thay vì", tick: false },
+  { en: "generate (v) /ˈdʒenəreɪt/", vn: "tạo ra, phát ra (điện, năng lượng)", tick: false },
+  { en: "back up (phr v) /bæk ʌp/", vn: "dự phòng, sao lưu", tick: false },
+  { en: "reliable (adj) /rɪˈlaɪəbl/", vn: "đáng tin cậy, ổn định", tick: false },
+  { en: "security (n) /sɪˈkjʊərəti/", vn: "an ninh, sự bảo đảm (energy ~)", tick: false },
+  { en: "paired with (phr) /peəd wɪð/", vn: "kết hợp cùng, đi đôi với", tick: false },
+  { en: "solar panel (np) /ˈsəʊlə ˈpænl/", vn: "tấm pin mặt trời", tick: false },
+  { en: "virtual (adj) /ˈvɜːtʃuəl/", vn: "ảo, mô phỏng qua phần mềm/mạng", tick: false },
+  { en: "power plant (np) /ˈpaʊə plɑːnt/", vn: "nhà máy điện", tick: false },
+  { en: "capacity (n) /kəˈpæsəti/", vn: "công suất, sức chứa, năng lực", tick: false },
+  { en: "rather than (conj/prep) /ˈrɑːðə ðæn/", vn: "thay vì, hơn là", tick: false },
+  { en: "conserve (v) /kənˈsɜːv/", vn: "bảo tồn, tiết kiệm (năng lượng, tài nguyên)", tick: false },
+  { en: "lower (v/adj) /ˈləʊə(r)/", vn: "hạ thấp, giảm / thấp hơn", tick: false },
+  { en: "minimise (v) /ˈmɪnɪmaɪz/", vn: "giảm thiểu, hạ xuống mức thấp nhất", tick: false },
+  { en: "model (n/v) /ˈmɒdl/", vn: "mô hình / làm mẫu", tick: false },
+  { en: "utilities (n) /juːˈtɪlətiz/", vn: "tiện ích công cộng (điện, nước, gas...)", tick: false },
+  { en: "handle (v/n) /ˈhændl/", vn: "xử lý, xoay xở / tay cầm", tick: false },
+  { en: "peak (n/adj/v) /piːk/", vn: "cao điểm, đỉnh / cao nhất / đạt đỉnh (~ demand)", tick: false },
+  { en: "demand (n/v) /dɪˈmɑːnd/", vn: "nhu cầu / đòi hỏi, yêu cầu", tick: false },
+  { en: "rely on (phr v) /rɪˈlaɪ ɒn/", vn: "dựa vào, phụ thuộc vào", tick: false },
+  { en: "fossil fuel (np) /ˈfɒsl ˈfjuːəl/", vn: "nhiên liệu hóa thạch", tick: false },
+  { en: "adoption (n) /əˈdɒpʃn/", vn: "sự áp dụng, tiếp nhận rộng rãi", tick: false },
+  { en: "outdated (adj) /ˌaʊtˈdeɪtɪd/", vn: "lỗi thời, lạc hậu", tick: false },
+  { en: "barrier (n) /ˈbæriə(r)/", vn: "rào cản, trở ngại", tick: false },
+  { en: "incentive (n) /ɪnˈsentɪv/", vn: "sự khuyến khích, ưu đãi", tick: false },
+  { en: "integration (n) /ˌɪntɪˈɡreɪʃn/", vn: "sự tích hợp, hội nhập", tick: false },
+  { en: "in the long run (idiom) /ɪn ðə lɒŋ rʌn/", vn: "về lâu dài", tick: false },
+  { en: "power grid (np) /ˈpaʊə ɡrɪd/", vn: "lưới điện", tick: false },
+  { en: "affordable (adj) /əˈfɔːdəbl/", vn: "giá cả phải chăng, vừa túi tiền", tick: false },
+  { en: "sustainable (adj) /səˈsteɪnəbl/", vn: "bền vững", tick: false },
+
+  // Đánh giá, tác động & trở ngại chung
+  { en: "criticise (v) /ˈkrɪtɪsaɪz/", vn: "chỉ trích, phê bình", tick: false },
+  { en: "compared to/with (phr) /kəmˈpeəd tuː/", vn: "so với, đem so sánh với", tick: false },
+  { en: "disrupt (v) /dɪsˈrʌpt/", vn: "làm gián đoạn, phá vỡ", tick: false },
+  { en: "warn (v) /wɔːn/", vn: "cảnh báo (~ sb about/against sth)", tick: false },
+  { en: "ordinary (adj) /ˈɔːdnri/", vn: "bình thường, thông thường", tick: false },
+  { en: "eventually (adv) /ɪˈventʃuəli/", vn: "cuối cùng, rốt cuộc", tick: false },
+  { en: "lasting (adj) /ˈlɑːstɪŋ/", vn: "lâu dài, bền vững", tick: false },
+  { en: "uncertain (adj) /ʌnˈsɜːtn/", vn: "không chắc chắn, bấp bênh", tick: false },
+  { en: "achieve (v) /əˈtʃiːv/", vn: "đạt được, giành được", tick: false },
+  { en: "appliance (n) /əˈplaɪəns/", vn: "thiết bị gia dụng", tick: false },
+  { en: "complex (adj/n) /ˈkɒmpleks/", vn: "phức tạp / khu phức hợp", tick: false },
+  { en: "organised (adj) /ˈɔːɡənaɪzd/", vn: "có tổ chức, ngăn nắp", tick: false },
+  { en: "isolate (v) /ˈaɪsəleɪt/", vn: "cô lập, tách biệt", tick: false },
+  { en: "temporary (adj) /ˈtemprəri/", vn: "tạm thời, nhất thời", tick: false },
+  { en: "encounter (v/n) /ɪnˈkaʊntə(r)/", vn: "gặp phải, chạm trán / cuộc chạm trán", tick: false },
+  { en: "obstacle (n) /ˈɒbstəkl/", vn: "chướng ngại vật, trở ngại", tick: false },
+  { en: "highlight (v/n) /ˈhaɪlaɪt/", vn: "làm nổi bật, nhấn mạnh / điểm nhấn", tick: false }
 
 ],
+  "Focus 02": [
+
+],
+
+  "Focus 03": [
+
+],
+  "Focus 04": [
+
+],
+
 
 };
 
